@@ -41,7 +41,7 @@ proyek_machine_learning/
 - [x] Simpan dataset siap latih ke `data/processed/` (`data/processed/dataset_aligned.csv`: 2.913 baris x 43 kolom)
 
 ### Tahap 2 — Kerangka Walk-Forward & Baseline
-- [ ] Implementasi *walk-forward validation* (expanding/sliding window tanpa *data leakage*)
+- [x] Implementasi *walk-forward validation* (expanding/sliding window tanpa *data leakage*)
 - [ ] Implementasi baseline **Naive / Random Walk**
 - [ ] Implementasi baseline pembanding (opsional: Ridge / ARIMA)
 
