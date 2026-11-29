@@ -48,7 +48,7 @@ proyek_machine_learning/
 ### Tahap 3 — Modeling Multi-Horizon (`h = 1, 5, 20`)
 - [x] Model **XGBoost** (*Internal Only* & *Internal + Eksternal*)
 - [x] Model **LSTM** (*Internal Only* & *Internal + Eksternal*)
-- [ ] Rekonstruksi prediksi *return* ke skala harga untuk metrik evaluasi harga
+- [x] Rekonstruksi prediksi *return* ke skala harga untuk metrik evaluasi harga
 
 ### Tahap 4 — Evaluasi Multi-Aspek & Interpretabilitas
 - [ ] Perbandingan metrik (RMSE, MAE, MAPE, Directional Accuracy) per horizon
