@@ -42,12 +42,12 @@ proyek_machine_learning/
 
 ### Tahap 2 — Kerangka Walk-Forward & Baseline
 - [x] Implementasi *walk-forward validation* (expanding/sliding window tanpa *data leakage*)
-- [ ] Implementasi baseline **Naive / Random Walk**
-- [ ] Implementasi baseline pembanding (opsional: Ridge / ARIMA)
+- [x] Implementasi baseline **Naive / Random Walk**
+- [x] Implementasi baseline pembanding (opsional: Ridge / ARIMA)
 
 ### Tahap 3 — Modeling Multi-Horizon (`h = 1, 5, 20`)
-- [ ] Model **XGBoost** (*Internal Only* & *Internal + Eksternal*)
-- [ ] Model **LSTM** (*Internal Only* & *Internal + Eksternal*)
+- [x] Model **XGBoost** (*Internal Only* & *Internal + Eksternal*)
+- [x] Model **LSTM** (*Internal Only* & *Internal + Eksternal*)
 - [ ] Rekonstruksi prediksi *return* ke skala harga untuk metrik evaluasi harga
 
 ### Tahap 4 — Evaluasi Multi-Aspek & Interpretabilitas
